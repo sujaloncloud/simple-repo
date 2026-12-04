@@ -1,0 +1,9 @@
+{
+  "name": "simple-ecc",
+  "version": "1.0.0",
+  "author": {
+    "name": "simple-repo"
+  },
+  "description": "ECC (Everything Claude Code): 328 skills, agents and commands for engineering, research, social, video and slides",
+  "repository": "https://github.com/affaan-m/ECC"
+}

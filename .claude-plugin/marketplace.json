@@ -1,0 +1,46 @@
+{
+  "name": "simple-repo",
+  "owner": {
+    "name": "simple-repo"
+  },
+  "metadata": {
+    "description": "Combined skills for research, personas, social, motion, graphics and presentations"
+  },
+  "plugins": [
+    {
+      "name": "simple-ecc",
+      "source": "./plugins/simple-ecc",
+      "description": "ECC (Everything Claude Code): 328 skills, agents and commands for engineering, research, social, video and slides"
+    },
+    {
+      "name": "simple-office-design",
+      "source": "./plugins/simple-office-design",
+      "description": "Anthropic's official skills: pptx, docx, xlsx, pdf, canvas-design, brand-guidelines, theme-factory, algorithmic-art and more"
+    },
+    {
+      "name": "simple-marketing",
+      "source": "./plugins/simple-marketing",
+      "description": "Marketing skills: customer research and personas, social, copywriting, ads, SEO, CRO, launch"
+    },
+    {
+      "name": "simple-hyperframes",
+      "source": "./plugins/simple-hyperframes",
+      "description": "HyperFrames: HTML-to-video motion graphics, captions, slideshows, video remakes"
+    },
+    {
+      "name": "simple-remotion",
+      "source": "./plugins/simple-remotion",
+      "description": "Official Remotion skills: making videos in React (captions, render, studio, multimedia)"
+    },
+    {
+      "name": "simple-uiux",
+      "source": "./plugins/simple-uiux",
+      "description": "UI/UX Pro Max: design system, brand, banner design, slides, UI styling"
+    },
+    {
+      "name": "simple-taste",
+      "source": "./plugins/simple-taste",
+      "description": "Taste skill: art direction so pages and visuals look less generic"
+    }
+  ]
+}

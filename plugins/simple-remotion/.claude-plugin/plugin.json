@@ -1,0 +1,9 @@
+{
+  "name": "simple-remotion",
+  "version": "1.0.0",
+  "author": {
+    "name": "simple-repo"
+  },
+  "description": "Official Remotion skills: making videos in React (captions, render, studio, multimedia)",
+  "repository": "https://github.com/remotion-dev/skills"
+}

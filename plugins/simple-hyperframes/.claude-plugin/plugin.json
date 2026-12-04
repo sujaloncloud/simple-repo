@@ -1,0 +1,9 @@
+{
+  "name": "simple-hyperframes",
+  "version": "1.0.0",
+  "author": {
+    "name": "simple-repo"
+  },
+  "description": "HyperFrames: HTML-to-video motion graphics, captions, slideshows, video remakes",
+  "repository": "https://github.com/heygen-com/hyperframes"
+}

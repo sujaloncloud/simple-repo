@@ -1,0 +1,9 @@
+{
+  "name": "simple-taste",
+  "version": "1.0.0",
+  "author": {
+    "name": "simple-repo"
+  },
+  "description": "Taste skill: art direction so pages and visuals look less generic",
+  "repository": "https://github.com/Leonxlnx/taste-skill"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "simple-office-design",
+  "version": "1.0.0",
+  "author": {
+    "name": "simple-repo"
+  },
+  "description": "Anthropic's official skills: pptx, docx, xlsx, pdf, canvas-design, brand-guidelines, theme-factory, algorithmic-art and more",
+  "repository": "https://github.com/anthropics/skills"
+}
