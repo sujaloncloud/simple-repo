@@ -4,5 +4,6 @@
   "author": {
     "name": "simple-repo"
   },
-  "repository": "https://github.com/HKUDS/CLI-Anything"
+  "repository": "https://github.com/HKUDS/CLI-Anything",
+  "version": "1.0.0"
 }
