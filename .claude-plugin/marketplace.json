@@ -41,6 +41,11 @@
       "name": "simple-taste",
       "source": "./plugins/simple-taste",
       "description": "Taste skill: art direction so pages and visuals look less generic"
+    },
+    {
+      "name": "simple-cli-anything",
+      "source": "./plugins/simple-cli-anything",
+      "description": "CLI-Anything: control 70+ GUI apps (GIMP, Blender, Inkscape, Kdenlive, OBS, LibreOffice, draw.io) from the command line"
     }
   ]
 }

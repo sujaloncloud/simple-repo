@@ -1,0 +1,8 @@
+{
+  "name": "simple-cli-anything",
+  "description": "CLI-Anything: control GUI apps (GIMP, Blender, Inkscape, Kdenlive, OBS, LibreOffice, draw.io and 70+ more) from the command line",
+  "author": {
+    "name": "simple-repo"
+  },
+  "repository": "https://github.com/HKUDS/CLI-Anything"
+}
